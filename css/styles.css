@@ -182,21 +182,22 @@ button {
   background-color: #404bbf;
 }
 
-/* .hero-title {
-} */
+.hero-title {
+  display: flex;
+  padding-top: 120px;
+  padding-bottom: 120px;
+}
 
 .hero-list {
   display: flex;
   gap: 24px;
-  padding-top: 120px;
-  padding-bottom: 120px;
 }
 
 /* .hero-title-text {
 } */
 
 .hero-title-item {
-  width: calc((100% - 96px) / 4);
+  width: calc((100% - 72px) / 4);
 }
 
 .hero-title-list {
@@ -205,14 +206,12 @@ button {
   line-height: 1.2;
   letter-spacing: 0.02em;
   color: #2e2f42;
-  /* padding-top: 120px; */
   padding-bottom: 8px;
 }
 
 .hero-title-list-description {
   letter-spacing: 0.02em;
   color: #434455;
-  /* padding-bottom: 120px; */
 }
 
 .hero-team {
@@ -236,20 +235,19 @@ button {
   background: #f4f4fd;
 }
 
-.hero-team-item-d {
+.hero-team-item {
   box-shadow:
     0 2px 1px 0 rgba(46, 47, 66, 0.08),
     0 1px 1px 0 rgba(46, 47, 66, 0.16),
     0 1px 6px 0 rgba(46, 47, 66, 0.08);
-  background-color: #fff;
   border-radius: 0 0 4px 4px;
+  background-color: #fff;
 }
 
-.hero-team-name-prof-d{
-  padding: 32px 16px 32px 16px;
-  border-left: 1px solid #e7e9fc;
-  border-right: 1px solid #e7e9fc;
-  border-bottom: 1px solid #e7e9fc;
+.hero-team-name-prof-d {
+  padding: 32px 0px 32px 0px;
+  width: 264px;
+  height: 120px;
 }
 
 .hero-team-name {
@@ -259,7 +257,7 @@ button {
   letter-spacing: 0.02em;
   text-align: center;
   color: #2e2f42;
-  padding: 0px 0px 8px 0px;
+  padding-bottom: 8px;
 }
 
 .hero-team-profession {
@@ -295,19 +293,28 @@ button {
 /* .portfolio-items-img {
 } */
 
+.portfolio-title-descr-d {
+  padding: 32px 16px 32px 16px;
+  border-left: 1px solid #e7e9fc;
+  border-right: 1px solid #e7e9fc;
+  border-bottom: 1px solid #e7e9fc;
+  background-color: #fff;
+  width: 360px;
+  height: 120px;
+}
+
 .portfolio-title {
   font-weight: 500;
   font-size: 20px;
   line-height: 1.2;
   letter-spacing: 0.02em;
   color: #2e2f42;
-  padding: 32px 0px 8px 16px;
+  padding-bottom: 8px;
 }
 
 .portfolio-description {
   letter-spacing: 0.02em;
   color: #434455;
-  padding: 0px 0px 32px 16px;
 }
 
 .footer {
